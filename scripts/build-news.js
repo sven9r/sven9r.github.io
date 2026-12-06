@@ -5,6 +5,7 @@ const path = require("path");
 const root = path.resolve(__dirname, "..");
 const start = "            <!-- NEWS_ITEMS_START: generated from content/news.md by scripts/build-news.js -->";
 const end = "            <!-- NEWS_ITEMS_END -->";
+const newsLink = /\[([^\[\]]+)\]\((https:\/\/[^\s()]+|[A-Za-z0-9_-]+\.html(?:#[A-Za-z0-9_-]+)?)\)/g;
 
 function escapeHtml(value) {
   return value.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;").replace(/'/g, "&#x27;");
@@ -36,9 +37,10 @@ function renderNews(markdown, html) {
   const startIndex = html.indexOf(start) + start.length;
   const endIndex = html.indexOf(end);
   if (endIndex < startIndex) throw new Error("News markers are out of order; existing news.html was left unchanged.");
-  const rendered = entries.map(({ datetime, label, text }) =>
-    `            <p><time datetime="${escapeHtml(datetime)}">${escapeHtml(label)}</time>: ${escapeHtml(text)}</p>`
-  ).join("\n");
+  const rendered = entries.map(({ datetime, label, text }) => {
+    const body = escapeHtml(text).replace(newsLink, '<a href="$2">$1</a>');
+    return `            <p><time datetime="${escapeHtml(datetime)}">${escapeHtml(label)}</time>: ${body}</p>`;
+  }).join("\n");
   return { html: html.slice(0, startIndex) + "\n" + rendered + "\n" + html.slice(endIndex), count: entries.length };
 }
 

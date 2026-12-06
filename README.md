@@ -42,7 +42,7 @@ Only an empty directory or one marked by a prior successful build can be overwri
 
 ### CV review
 
-The public CV is based on the 7 October 2026 Berkeley Arthropod Biodiversity application CV. Its four-page public copy removes the private phone, street address and referee email addresses; original application files remain local. Built CV links include a content fingerprint so a replacement does not keep opening an older browser copy.
+The December 2026 public CV includes the published Oʻahu eDNA paper, the latest conference presentations, and Primer Atlas. It uses the layout and public contact details of the October edition. The four page images and their accessible text live under `assets/cv/`. Update the preview manifest with the PDF’s SHA-256 whenever the CV changes. Built CV links include a content fingerprint so a replacement does not keep opening an older browser copy.
 
 The existing application-specific CV is blocked by default. Replace its HTML links with a reviewed public CV or remove the links before preparing a final release. For a provisional draft without a CV:
 
@@ -68,7 +68,7 @@ Do not add a `CNAME` file for `weblab.science` until domain ownership and DNS ar
 
 ## Publication citation counts
 
-The eleven published papers remain a curated list in `research.html`. Each has a DOI attribute. OpenAlex citation counts are cached in `content/citations.json`; they do not change the bibliography or manuscript statuses.
+Published papers remain a curated list in `research.html`. Each has a DOI attribute. OpenAlex citation counts are cached in `content/citations.json`; they do not change the bibliography or manuscript statuses.
 
 Run `python3 scripts/update-citations.py`, then `python3 scripts/prepare-site.py --base-url https://sven9r.github.io`. The public build labels counts with OpenAlex and their retrieval date. Failed lookups retain each paper's previous successful count and checked date; an outage does not replace a known count with zero or imply a new check.
 

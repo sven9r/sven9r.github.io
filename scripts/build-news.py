@@ -11,6 +11,7 @@ SOURCE_PATH = ROOT / "content" / "news.md"
 TARGET_PATH = ROOT / "news.html"
 START = "            <!-- NEWS_ITEMS_START: generated from content/news.md by scripts/build-news.js -->"
 END = "            <!-- NEWS_ITEMS_END -->"
+NEWS_LINK = re.compile(r"\[([^\[\]]+)\]\((https://[^\s()]+|[A-Za-z0-9_-]+\.html(?:#[A-Za-z0-9_-]+)?)\)")
 
 
 def parse_news(markdown):
@@ -36,6 +37,10 @@ def parse_news(markdown):
     return entries
 
 
+def render_text(text):
+    return NEWS_LINK.sub(r'<a href="\2">\1</a>', escape(text))
+
+
 def render_news(markdown, html):
     entries = parse_news(markdown)
     if html.count(START) != 1 or html.count(END) != 1:
@@ -45,7 +50,7 @@ def render_news(markdown, html):
     if end_index < start_index:
         raise ValueError("News markers are out of order; existing news.html was left unchanged.")
     rendered = "\n".join(
-        f'            <p><time datetime="{escape(datetime)}">{escape(label)}</time>: {escape(text)}</p>'
+        f'            <p><time datetime="{escape(datetime)}">{escape(label)}</time>: {render_text(text)}</p>'
         for datetime, label, text in entries
     )
     return html[:start_index] + "\n" + rendered + "\n" + html[end_index:], len(entries)
