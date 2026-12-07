@@ -3,68 +3,74 @@
   "source": "OpenAlex",
   "works": {
     "10.1002/ece3.72175": {
-      "captured_at": "2026-11-30T19:28:30Z",
+      "captured_at": "2026-12-07T19:54:03Z",
       "cited_by_count": 2,
       "doi": "10.1002/ece3.72175",
       "openalex_id": "https://openalex.org/W4414770940"
     },
     "10.1002/edn3.70196": {
-      "captured_at": "2026-11-30T19:28:30Z",
+      "captured_at": "2026-12-07T19:54:03Z",
       "cited_by_count": 4,
       "doi": "10.1002/edn3.70196",
       "openalex_id": "https://openalex.org/W4415023229"
     },
+    "10.1002/edn3.70407": {
+      "captured_at": "2026-12-07T19:54:02Z",
+      "cited_by_count": 1,
+      "doi": "10.1002/edn3.70407",
+      "openalex_id": "https://openalex.org/W7153482983"
+    },
     "10.1016/j.cub.2024.07.100": {
-      "captured_at": "2026-11-30T19:28:31Z",
+      "captured_at": "2026-12-07T19:54:05Z",
       "cited_by_count": 16,
       "doi": "10.1016/j.cub.2024.07.100",
       "openalex_id": "https://openalex.org/W4401911089"
     },
     "10.1016/j.ympev.2023.107988": {
-      "captured_at": "2026-11-30T19:28:31Z",
+      "captured_at": "2026-12-07T19:54:05Z",
       "cited_by_count": 15,
       "doi": "10.1016/j.ympev.2023.107988",
       "openalex_id": "https://openalex.org/W4389502351"
     },
     "10.1038/s41559-025-02812-6": {
-      "captured_at": "2026-11-30T19:28:30Z",
-      "cited_by_count": 11,
+      "captured_at": "2026-12-07T19:54:04Z",
+      "cited_by_count": 13,
       "doi": "10.1038/s41559-025-02812-6",
       "openalex_id": "https://openalex.org/W4412819523"
     },
     "10.1098/rsbl.2022.0091": {
-      "captured_at": "2026-11-30T19:28:32Z",
+      "captured_at": "2026-12-07T19:54:07Z",
       "cited_by_count": 47,
       "doi": "10.1098/rsbl.2022.0091",
       "openalex_id": "https://openalex.org/W4282919837"
     },
     "10.1111/1755-0998.13710": {
-      "captured_at": "2026-11-30T19:28:32Z",
+      "captured_at": "2026-12-07T19:54:06Z",
       "cited_by_count": 39,
       "doi": "10.1111/1755-0998.13710",
       "openalex_id": "https://openalex.org/W4294368545"
     },
     "10.1111/1755-0998.13900": {
-      "captured_at": "2026-11-30T19:28:31Z",
+      "captured_at": "2026-12-07T19:54:06Z",
       "cited_by_count": 38,
       "doi": "10.1111/1755-0998.13900",
       "openalex_id": "https://openalex.org/W4389069045"
     },
     "10.1111/1755-0998.70172": {
-      "captured_at": "2026-11-30T19:28:29Z",
-      "cited_by_count": 5,
+      "captured_at": "2026-12-07T19:54:02Z",
+      "cited_by_count": 6,
       "doi": "10.1111/1755-0998.70172",
       "openalex_id": "https://openalex.org/W7166147580"
     },
     "10.1111/een.13382": {
-      "captured_at": "2026-11-30T19:28:31Z",
+      "captured_at": "2026-12-07T19:54:04Z",
       "cited_by_count": 12,
       "doi": "10.1111/een.13382",
       "openalex_id": "https://openalex.org/W4402658607"
     },
     "10.7554/elife.78521": {
-      "captured_at": "2026-11-30T19:28:32Z",
-      "cited_by_count": 44,
+      "captured_at": "2026-12-07T19:54:06Z",
+      "cited_by_count": 45,
       "doi": "10.7554/elife.78521",
       "openalex_id": "https://openalex.org/W4308684838"
     }
